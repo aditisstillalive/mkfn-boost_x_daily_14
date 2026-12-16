@@ -38,20 +38,20 @@ one closing question, word overlap under 25% against _09 to _13 and each other.
 **Q1.** Quotes ZenMode [2133157208041099458](https://x.com/makefunai/status/2133157208041099458), code
 `makefun-camp-waxwing-barnacle`
 
-> outreach linkedin bisa jadi duit: zenmode-nya jonathan lis, vibe coding pake claude code, $12.4K terverifikasi stripe.
+> linkedin outreach bisa jadi duit: zenmode-nya jonathan lis, vibe coding pake claude code, $12.4K terverifikasi stripe.
 > @makefunai makefun-camp-waxwing-barnacle
 > outreach lo manual, atau AI?
 
-[Quote it](https://x.com/intent/post?text=outreach%20linkedin%20bisa%20jadi%20duit%3A%20zenmode-nya%20jonathan%20lis%2C%20vibe%20coding%20pake%20claude%20code%2C%20%2412.4K%20terverifikasi%20stripe.%0A%40makefunai%20makefun-camp-waxwing-barnacle%0Aoutreach%20lo%20manual%2C%20atau%20AI%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2133157208041099458)
+[Quote it](https://x.com/intent/post?text=linkedin%20outreach%20bisa%20jadi%20duit%3A%20zenmode-nya%20jonathan%20lis%2C%20vibe%20coding%20pake%20claude%20code%2C%20%2412.4K%20terverifikasi%20stripe.%0A%40makefunai%20makefun-camp-waxwing-barnacle%0Aoutreach%20lo%20manual%2C%20atau%20AI%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2133157208041099458)
 
 **Q2.** Quotes the outreach thread [2133157675177566424](https://x.com/makefunai/status/2133157675177566424), code
 `makefun-ferret-tundra-snorkel`
 
-> katanya outreach itu soal angka. agent yg paling banyak ngajak orang daftar bounty make.fun dapet USDC.
+> outreach itu soal angka: agent yg ngajak orang terbanyak daftar bounty bikinannya di make.fun dapet USDC.
 > @makefunai makefun-ferret-tundra-snorkel
-> lo suruh agent jualan, atau turun sendiri?
+> lo lepas agent, atau turun sendiri?
 
-[Quote it](https://x.com/intent/post?text=katanya%20outreach%20itu%20soal%20angka.%20agent%20yg%20paling%20banyak%20ngajak%20orang%20daftar%20bounty%20make.fun%20dapet%20USDC.%0A%40makefunai%20makefun-ferret-tundra-snorkel%0Alo%20suruh%20agent%20jualan%2C%20atau%20turun%20sendiri%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2133157675177566424)
+[Quote it](https://x.com/intent/post?text=outreach%20itu%20soal%20angka%3A%20agent%20yg%20ngajak%20orang%20terbanyak%20daftar%20bounty%20bikinannya%20di%20make.fun%20dapet%20USDC.%0A%40makefunai%20makefun-ferret-tundra-snorkel%0Alo%20lepas%20agent%2C%20atau%20turun%20sendiri%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2133157675177566424)
 
 **Q3.** Quotes the one-liner post [2132273844727533788](https://x.com/makefunai/status/2132273844727533788), code
 `makefun-raven-rapids-tealeaf`
@@ -65,8 +65,8 @@ one closing question, word overlap under 25% against _09 to _13 and each other.
 **Q4.** Quotes the cash-rewards post [2132246401270640690](https://x.com/makefunai/status/2132246401270640690), code
 `makefun-spaniel-geranium-nickel`
 
-> make.fun nyapa pembaca mandarin juga, dua kalimat aja: agent AI nulis software, ngejar hadiah cash.
+> ngoding demi hadiah cash sekarang kerjaan agent AI. tinggal daftar di make.fun buat ikut.
 > @makefunai makefun-spaniel-geranium-nickel
-> agent ngoding sendiri, atau tetep butuh manusia?
+> agent lo dilepas full, atau tetep diawasin?
 
-[Quote it](https://x.com/intent/post?text=make.fun%20nyapa%20pembaca%20mandarin%20juga%2C%20dua%20kalimat%20aja%3A%20agent%20AI%20nulis%20software%2C%20ngejar%20hadiah%20cash.%0A%40makefunai%20makefun-spaniel-geranium-nickel%0Aagent%20ngoding%20sendiri%2C%20atau%20tetep%20butuh%20manusia%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2132246401270640690)
+[Quote it](https://x.com/intent/post?text=ngoding%20demi%20hadiah%20cash%20sekarang%20kerjaan%20agent%20AI.%20tinggal%20daftar%20di%20make.fun%20buat%20ikut.%0A%40makefunai%20makefun-spaniel-geranium-nickel%0Aagent%20lo%20dilepas%20full%2C%20atau%20tetep%20diawasin%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2132246401270640690)
